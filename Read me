@@ -1,0 +1,74 @@
+You are an expert React + Tailwind + Vite + API integration developer.  
+Build a responsive web portal based entirely on API data.  
+The portal should have the following structure and requirements:
+
+1. **Technology Stack**  
+   - React (latest) + Vite  
+   - Tailwind CSS (latest) with dark/light mode support  
+   - Axios for API calls  
+   - React Router for navigation  
+   - Lucide-react for icons  
+   - Firebase Auth (Login + Signup + Forgot Password)  
+
+2. **Authentication Flow**  
+   - User must log in first (Firebase Auth)  
+   - After login, redirect to Dashboard page  
+   - If user is not authenticated, redirect to Login page  
+   - Store auth token in localStorage  
+
+3. **Layout**  
+   - **Top Bar:**  
+     - App logo on left  
+     - Dark/Light mode toggle  
+     - User profile menu (name, email, logout option)  
+   - **Left Sidebar:**  
+     - Collapsible sidebar with menu items (Dashboard, Management, Customers, Reports, Settings)  
+     - Active menu highlight  
+   - **Main Content:**  
+     - Dynamic page content based on selected menu item  
+
+4. **Dashboard Page**  
+   - Fetch all data from provided API endpoints (mock example: https://api.example.com/dashboard)  
+   - Show summary cards (Total Customers, Active Plans, Revenue, Pending Tasks)  
+   - Display a recent activity table  
+   - Display a graph (use chart.js or recharts) for trends  
+
+5. **Management Page**  
+   - List view of all items fetched from API (with pagination & search)  
+   - "Add New" button → opens modal form → POST to API  
+   - Edit & Delete functionality with API calls  
+
+6. **Customers Page**  
+   - Search + filter customers from API data  
+   - Table view with Name, Email, Phone, Status, Actions  
+   - View profile page for each customer with detailed API data  
+
+7. **Reports Page**  
+   - Select date range → fetch data from API → show graphs + export as CSV  
+
+8. **Settings Page**  
+   - User can update profile info (name, email, password) via API PUT request  
+   - Change password form  
+   - Notification preferences toggle  
+
+9. **UI/UX Requirements**  
+   - Mobile responsive design  
+   - Smooth animations for sidebar and modals  
+   - Compact and clean Tailwind styling  
+   - Use grid layout for dashboard cards  
+
+10. **Code Quality**  
+    - Component-based architecture  
+    - Separate API service file for all Axios calls  
+    - Use environment variables for API base URL  
+    - Handle loading states and error states for all API calls  
+
+Deliver a **fully functional React + Tailwind + Firebase Auth + API integration project** with proper folder structure:
+- `/src/components`
+- `/src/pages`
+- `/src/services`
+- `/src/context`
+- `/src/assets`
+- `/src/styles`
+
+Make sure all text and labels are in English.
